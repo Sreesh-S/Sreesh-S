@@ -37,7 +37,7 @@ I enjoy working with Python, data analytics, machine learning, and understanding
 
 ## 🌐 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/s-sreesh  
-- 🌐 Portfolio: sreesh-portfolio.vercel.app
+- 🌐 Portfolio: https://sreesh-portfolio.vercel.app/
 ---
 
 ⭐ *Always learning. Always building.*
