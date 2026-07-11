@@ -1,8 +1,8 @@
 # Hi, I'm S Sreesh 👋
 
-🎓 MCA Student | 🐍 Python Developer | 📊 Data Science & Analytics | 🔐 Cyber Security Intern  
+🎓 MCA | 🐍 Python Developer | 📊 Data Science & Analytics | 🔐 Cyber Security Intern  
 
-I'm an MCA student passionate about building data-driven and secure software solutions.  
+I'm an MCA Graduate passionate about building data-driven and secure software solutions.  
 I enjoy working with Python, data analytics, machine learning, and understanding how secure systems are designed.
 
 ---
